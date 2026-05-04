@@ -10,7 +10,7 @@
     transform: translateY(-4px);
 }
 
-/* SHIMMER BASE */
+
 .skeleton {
     position: relative;
     overflow: hidden;
