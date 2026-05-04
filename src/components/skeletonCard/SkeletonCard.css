@@ -1,0 +1,96 @@
+/* CARD CONTAINER */
+.skeleton-card {
+    background: #1c1c24;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.skeleton-card:hover {
+    transform: translateY(-4px);
+}
+
+/* SHIMMER BASE */
+.skeleton {
+    position: relative;
+    overflow: hidden;
+    background: #2a2a3a;
+    animation: pulse 1.5s ease-in-out infinite alternate;
+}
+
+.skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.08),
+            transparent);
+    animation: shimmer 1.4s infinite;
+}
+
+/* THUMBNAIL */
+.thumbnail {
+    height: 180px;
+    width: 100%;
+}
+
+/* CONTENT */
+.skeleton-content {
+    padding: 12px;
+}
+
+/* ROW LAYOUT */
+.row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+/* AVATAR (channel icon) */
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+/* TEXT BLOCK */
+.text {
+    flex: 1;
+}
+
+/* TITLE */
+.title {
+    height: 14px;
+    width: 90%;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+/* CHANNEL */
+.channel {
+    height: 12px;
+    width: 60%;
+    border-radius: 6px;
+}
+
+/* SHIMMER ANIMATION */
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes pulse {
+    from {
+        opacity: 0.85;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
