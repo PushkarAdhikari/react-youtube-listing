@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import './App.css'
 
 import Card from "./components/Card";
-import SkeletonCard from "./components/SkeletonCard/SkeletonCard";
+import SkeletonCard from "./components/skeletonCard/SkeletonCard";
 
 function App() {
   const [videos, setVideos] = useState([]);
